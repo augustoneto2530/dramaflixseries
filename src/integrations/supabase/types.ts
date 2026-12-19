@@ -26,6 +26,7 @@ export type Database = {
           product_name: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content_id?: string | null
           created_at?: string
@@ -66,6 +67,7 @@ export type Database = {
           id: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           clicked_at?: string
           content_id: string
@@ -110,6 +112,7 @@ export type Database = {
           total_episodes: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           banner_image_url?: string | null
           category: Database["public"]["Enums"]["content_category"]
@@ -163,6 +166,7 @@ export type Database = {
           updated_at: string
           video_url: string
         }
+        ComputedFields: never
         Insert: {
           content_id: string
           created_at?: string
@@ -204,6 +208,7 @@ export type Database = {
           last_seen: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           is_online?: boolean
@@ -236,6 +241,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           adult_access_end_date?: string | null
           adult_access_start_date?: string | null
@@ -289,11 +295,12 @@ export type Database = {
           processed_at: string | null
           product_id: string | null
           product_name: string | null
-          raw_data: Json
+          raw_data: NonNullable<Json>
           transaction_id: string | null
           user_id: string | null
           webhook_type: Database["public"]["Enums"]["plan_type"]
         }
+        ComputedFields: never
         Insert: {
           amount?: number | null
           buyer_document?: string | null
@@ -310,7 +317,7 @@ export type Database = {
           processed_at?: string | null
           product_id?: string | null
           product_name?: string | null
-          raw_data: Json
+          raw_data: NonNullable<Json>
           transaction_id?: string | null
           user_id?: string | null
           webhook_type: Database["public"]["Enums"]["plan_type"]
@@ -331,7 +338,7 @@ export type Database = {
           processed_at?: string | null
           product_id?: string | null
           product_name?: string | null
-          raw_data?: Json
+          raw_data?: NonNullable<Json>
           transaction_id?: string | null
           user_id?: string | null
           webhook_type?: Database["public"]["Enums"]["plan_type"]
@@ -351,6 +358,7 @@ export type Database = {
           price: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           currency?: string
@@ -389,6 +397,7 @@ export type Database = {
           user_id: string
           webhook_id: string | null
         }
+        ComputedFields: never
         Insert: {
           content_id: string
           created_at?: string
@@ -434,6 +443,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role?: Database["public"]["Enums"]["app_role"]
@@ -453,6 +463,7 @@ export type Database = {
           id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           content_id: string
           created_at?: string
@@ -484,6 +495,7 @@ export type Database = {
           progress_seconds: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           completed?: boolean
           episode_id: string
