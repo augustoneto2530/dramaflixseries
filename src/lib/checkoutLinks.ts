@@ -1,6 +1,8 @@
 export const CHECKOUT_LINKS = {
-  monthly: "https://ggcheckout.app/checkout/v5/7OKYddFAbmOKkwAJAwu5",
-  annualVip: "https://ggcheckout.app/checkout/v5/mQb46CSFk2UVrn1L5lGE",
-  adultPopup: "https://ggcheckout.app/checkout/v5/f56n7KAGZUvnzze119V4",
-  adultContentPage: "https://ggcheckout.app/checkout/v5/7ZsajmzPRfzCuIh5vUG1",
+  monthly: "https://checkout.lowify.com.br/checkout.php?product_id=qw2NNP",
+  annualVip: "https://checkout.lowify.com.br/checkout.php?product_id=Obp8jS",
+  vip: "https://checkout.lowify.com.br/checkout.php?product_id=WjDoSa",
+  adultPopup: "https://checkout.lowify.com.br/checkout.php?product_id=YRGYp3",
+  adultContentPage: "https://checkout.lowify.com.br/checkout.php?product_id=YRGYp3",
+  professoraMia: "https://checkout.lowify.com.br/checkout.php?product_id=RCmGgS",
 } as const;
